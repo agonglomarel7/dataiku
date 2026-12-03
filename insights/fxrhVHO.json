@@ -30,7 +30,7 @@
       "type": "lines",
       "variant": "normal",
       "name": "Moy. de nb_sinistres by month and branche",
-      "userEditedName": false,
+      "userEditedName": true,
       "displayWithEChartsByDefault": true,
       "genericDimension0": [
         {
