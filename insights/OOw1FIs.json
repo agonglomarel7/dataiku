@@ -54,6 +54,8 @@
             "measureIdx": 0,
             "label": "Moyenne de ratio_sp, décroissant"
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
@@ -86,6 +88,8 @@
             "measureIdx": 0,
             "label": "Moyenne de ratio_sp, décroissant"
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
@@ -118,6 +122,8 @@
             "label": "Ordonnancement naturel",
             "sortAscending": true
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
