@@ -79,22 +79,6 @@
       "disabled": false,
       "type": "NumericalFormatConverter",
       "params": {
-        "inFormat": "RAW",
-        "outCol": "",
-        "columns": [
-          "montant"
-        ],
-        "outFormat": "FR",
-        "appliesTo": "SINGLE_COLUMN"
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "NumericalFormatConverter",
-      "params": {
         "inFormat": "FR",
         "outCol": "montant_decimal",
         "columns": [
@@ -241,7 +225,7 @@
       "alwaysShowComment": false
     },
     {
-      "preview": true,
+      "preview": false,
       "metaType": "PROCESSOR",
       "disabled": false,
       "type": "StringTransformer",
@@ -290,6 +274,7 @@
     "montant_decimal": 134,
     "date_survenance_parsed_month": 225,
     "montant": 134,
+    "montant_copy": 134,
     "date_survenance_parsed": 180,
     "date_survenance_parsed_year": 218,
     "date_survenance_parsed_day": 210,
@@ -297,7 +282,8 @@
     "contrat_id": 120,
     "date_declaration": 162,
     "date_survenance": 155,
-    "statut": 100
+    "statut": 100,
+    "montant_final": 134
   },
   "sorting": [],
   "globalSearchQuery": "",
