@@ -20,11 +20,19 @@
       },
       {
         "d": true,
+        "name": "cout_moyen"
+      },
+      {
+        "d": true,
         "name": "charge"
       },
       {
         "d": true,
         "name": "sinistre_id_count_lag_diff"
+      },
+      {
+        "d": true,
+        "name": "evolution_pct"
       },
       {
         "d": true,
@@ -78,6 +86,18 @@
         "appliesTo": "SINGLE_COLUMN"
       },
       "alwaysShowComment": false
+    },
+    {
+      "preview": true,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "CreateColumnWithGREL",
+      "params": {
+        "expression": "nb_sinistres * 1.0 / (nb_sinistres - sinistre_id_count_lag_diff) - 1",
+        "column": "evolution_pct",
+        "errorColumn": ""
+      },
+      "alwaysShowComment": false
     }
   ],
   "maxProcessedMemTableBytes": -1,
@@ -110,9 +130,11 @@
   "columnWidthsByName": {
     "nb_sinistres": 105,
     "charge": 141,
+    "cout_moyen": 141,
     "month": 100,
     "year": 100,
     "branche": 100,
+    "evolution_pct": 162,
     "count": 100,
     "sinistre_id_count_lag_diff": 210,
     "charge_sum": 141
