@@ -20,11 +20,15 @@
       },
       {
         "d": true,
-        "name": "montant_avg"
+        "name": "cout_moyen"
       },
       {
         "d": true,
         "name": "charge"
+      },
+      {
+        "d": true,
+        "name": "count"
       },
       {
         "d": true,
@@ -95,36 +99,9 @@
       "disabled": false,
       "type": "CreateColumnWithGREL",
       "params": {
-        "expression": "(1.0*montant_avg)/nb_sinistres",
-        "column": "cout_moyen",
-        "errorColumn": ""
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "CreateColumnWithGREL",
-      "params": {
         "expression": "(1.0*nb_sinistres) / nb_contrat_actifs",
         "column": "frequence",
         "errorColumn": ""
-      },
-      "alwaysShowComment": false
-    },
-    {
-      "preview": false,
-      "metaType": "PROCESSOR",
-      "disabled": false,
-      "type": "ColumnsSelector",
-      "params": {
-        "columns": [
-          "cout_moyen",
-          "count"
-        ],
-        "keep": false,
-        "appliesTo": "COLUMNS"
       },
       "alwaysShowComment": false
     }
