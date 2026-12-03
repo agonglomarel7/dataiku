@@ -36,7 +36,7 @@
             "padding": 0,
             "titleOptions": {
               "showTitle": "YES",
-              "title": "Moy. de ratio_sp by pays and branche",
+              "title": "Ratio S/P par pays et branche",
               "fontColor": "#000000",
               "fontSize": 13
             },
@@ -85,7 +85,7 @@
             "padding": 0,
             "titleOptions": {
               "showTitle": "YES",
-              "title": "Moy. de nb_sinistres by month and branche",
+              "title": "Nombre de sinistres par mois et par branche",
               "fontColor": "#000000",
               "fontSize": 13
             },
