@@ -69,7 +69,7 @@
       {"name":"branche","type":"string"},
       {"name":"year","type":"bigint"},
       {"name":"nb_sinistres","type":"bigint"},
-      {"name":"montant_avg","type":"double"},
+      {"name":"cout_moyen","type":"double"},
       {"name":"charge","type":"double"},
       {"name":"count","type":"bigint"},
       {"name":"sinistre_id_count_lag_diff","type":"bigint"},
