@@ -28,10 +28,6 @@
       },
       {
         "d": true,
-        "name": "count"
-      },
-      {
-        "d": true,
         "name": "nb_contrat_actifs"
       },
       {
@@ -102,6 +98,20 @@
         "expression": "(1.0*nb_sinistres) / nb_contrat_actifs",
         "column": "frequence",
         "errorColumn": ""
+      },
+      "alwaysShowComment": false
+    },
+    {
+      "preview": false,
+      "metaType": "PROCESSOR",
+      "disabled": false,
+      "type": "ColumnsSelector",
+      "params": {
+        "columns": [
+          "count"
+        ],
+        "keep": false,
+        "appliesTo": "SINGLE_COLUMN"
       },
       "alwaysShowComment": false
     }
