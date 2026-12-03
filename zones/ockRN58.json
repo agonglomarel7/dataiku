@@ -7,10 +7,6 @@
       "objectType": "DATASET"
     },
     {
-      "objectId": "compute_sinistres_clean_joined",
-      "objectType": "RECIPE"
-    },
-    {
       "objectId": "sinistres_enrichis",
       "objectType": "DATASET"
     },
@@ -21,10 +17,6 @@
     {
       "objectId": "contrats_enrichis",
       "objectType": "DATASET"
-    },
-    {
-      "objectId": "compute_contrats_enrichis",
-      "objectType": "RECIPE"
     }
   ],
   "shared": [],
