@@ -7,10 +7,10 @@
           "input": "statut",
           "col": "contrat_id",
           "string": "Refuse",
-          "num": 0.0,
+          "num": 0,
           "items": [],
           "operator": "!\u003d [string]",
-          "num2": 0.0
+          "num2": 0
         }
       ]
     },
@@ -19,13 +19,52 @@
   },
   "keys": [
     {
-      "column": "month"
+      "last": false,
+      "max": false,
+      "column": "month",
+      "count": false,
+      "sum": false,
+      "concat": false,
+      "type": "bigint",
+      "mode": false,
+      "countDistinct": false,
+      "min": false,
+      "avg": false,
+      "median": false,
+      "stddev": false,
+      "first": false
     },
     {
-      "column": "branche"
+      "last": false,
+      "max": false,
+      "column": "branche",
+      "count": false,
+      "sum": false,
+      "concat": false,
+      "type": "string",
+      "mode": false,
+      "countDistinct": false,
+      "min": false,
+      "avg": false,
+      "median": false,
+      "stddev": false,
+      "first": false
     },
     {
-      "column": "year"
+      "last": false,
+      "max": false,
+      "column": "year",
+      "count": false,
+      "sum": false,
+      "concat": false,
+      "type": "bigint",
+      "mode": false,
+      "countDistinct": false,
+      "min": false,
+      "avg": false,
+      "median": false,
+      "stddev": false,
+      "first": false
     }
   ],
   "values": [
@@ -35,6 +74,7 @@
       "firstLastNotNull": false,
       "column": "sinistre_id",
       "count": true,
+      "$idx": 0,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -56,6 +96,7 @@
       "firstLastNotNull": false,
       "column": "contrat_id",
       "count": false,
+      "$idx": 1,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -77,6 +118,7 @@
       "firstLastNotNull": false,
       "column": "date_survenance",
       "count": false,
+      "$idx": 2,
       "sum": false,
       "concat": false,
       "type": "dateonly",
@@ -98,6 +140,7 @@
       "firstLastNotNull": false,
       "column": "date_declaration",
       "count": false,
+      "$idx": 3,
       "sum": false,
       "concat": false,
       "type": "dateonly",
@@ -119,6 +162,7 @@
       "firstLastNotNull": false,
       "column": "type_sinistre",
       "count": false,
+      "$idx": 4,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -140,6 +184,7 @@
       "firstLastNotNull": false,
       "column": "montant",
       "count": false,
+      "$idx": 5,
       "sum": true,
       "concat": false,
       "type": "double",
@@ -161,6 +206,7 @@
       "firstLastNotNull": false,
       "column": "statut",
       "count": false,
+      "$idx": 6,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -182,6 +228,7 @@
       "firstLastNotNull": false,
       "column": "client_id",
       "count": false,
+      "$idx": 7,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -203,6 +250,7 @@
       "firstLastNotNull": false,
       "column": "produit_code",
       "count": false,
+      "$idx": 8,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -224,6 +272,7 @@
       "firstLastNotNull": false,
       "column": "pays",
       "count": false,
+      "$idx": 9,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -284,10 +333,46 @@
   },
   "enlargeYourBits": true,
   "outputColumnNameOverrides": {
-    "montant_sum": "charge"
+    "montant_sum": "charge",
+    "montant_avg": "cout_moyen"
   },
   "computedColumns": [],
   "postFilter": {
+    "$status": {
+      "schema": {
+        "columns": [
+          {
+            "name": "month",
+            "type": "bigint"
+          },
+          {
+            "name": "branche",
+            "type": "string"
+          },
+          {
+            "name": "year",
+            "type": "bigint"
+          },
+          {
+            "name": "sinistre_id_count",
+            "type": "bigint"
+          },
+          {
+            "name": "montant_avg",
+            "type": "double"
+          },
+          {
+            "name": "montant_sum",
+            "type": "double"
+          },
+          {
+            "name": "count",
+            "type": "bigint"
+          }
+        ],
+        "userModified": false
+      }
+    },
     "distinct": false,
     "enabled": false
   },
