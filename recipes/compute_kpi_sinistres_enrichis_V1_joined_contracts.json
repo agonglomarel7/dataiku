@@ -13,7 +13,7 @@
     "main": {
       "items": [
         {
-          "ref": "kpi_sinistres_enrichis_V1",
+          "ref": "kpi_sinistres_enrichis",
           "deps": []
         },
         {

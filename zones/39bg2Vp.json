@@ -19,10 +19,6 @@
       "objectType": "RECIPE"
     },
     {
-      "objectId": "kpi_sinistres_enrichis_V1",
-      "objectType": "DATASET"
-    },
-    {
       "objectId": "compute_kpi_sinistres_enrichis_V1",
       "objectType": "RECIPE"
     },
@@ -48,6 +44,10 @@
     },
     {
       "objectId": "sinistres_enrichis_by_month",
+      "objectType": "DATASET"
+    },
+    {
+      "objectId": "kpi_sinistres_enrichis",
       "objectType": "DATASET"
     }
   ],
