@@ -72,6 +72,7 @@
       {"name":"cout_moyen","type":"double"},
       {"name":"charge","type":"double"},
       {"name":"sinistre_id_count_lag_diff","type":"bigint"},
+      {"name":"evolution_pct","type":"double"},
       {"name":"charge_sum","type":"double"}
     ],
     "userModified": true
