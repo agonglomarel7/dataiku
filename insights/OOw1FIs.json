@@ -30,7 +30,7 @@
       "type": "grouped_columns",
       "variant": "normal",
       "name": "Moy. de ratio_sp by pays and branche",
-      "userEditedName": false,
+      "userEditedName": true,
       "displayWithEChartsByDefault": true,
       "genericDimension0": [
         {
