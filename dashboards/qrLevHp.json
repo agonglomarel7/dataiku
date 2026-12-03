@@ -36,6 +36,7 @@
             "padding": 0,
             "titleOptions": {
               "showTitle": "YES",
+              "title": "Moy. de ratio_sp by pays and branche",
               "fontColor": "#000000",
               "fontSize": 13
             },
