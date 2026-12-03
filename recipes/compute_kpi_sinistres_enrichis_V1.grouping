@@ -353,7 +353,8 @@
   "enlargeYourBits": true,
   "outputColumnNameOverrides": {
     "montant_sum": "charge",
-    "sinistre_id_count": "nb_sinistres"
+    "sinistre_id_count": "nb_sinistres",
+    "montant_avg": "cout_moyen"
   },
   "computedColumns": [],
   "postFilter": {
