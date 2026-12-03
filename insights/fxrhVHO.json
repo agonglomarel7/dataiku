@@ -54,6 +54,8 @@
             "label": "Ordonnancement naturel",
             "sortAscending": true
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
@@ -86,6 +88,8 @@
             "measureIdx": 0,
             "label": "Moyenne de nb_sinistres, décroissant"
           },
+          "prefix": "",
+          "suffix": "",
           "multiplier": "Auto",
           "hideTrailingZeros": true,
           "digitGrouping": "DEFAULT",
