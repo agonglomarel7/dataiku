@@ -25,14 +25,6 @@
     {
       "objectId": "compute_contrats_enrichis",
       "objectType": "RECIPE"
-    },
-    {
-      "objectId": "compute_kpi_contrats_enrichis_V1",
-      "objectType": "RECIPE"
-    },
-    {
-      "objectId": "kpi_contrats_enrichis",
-      "objectType": "DATASET"
     }
   ],
   "shared": [],
