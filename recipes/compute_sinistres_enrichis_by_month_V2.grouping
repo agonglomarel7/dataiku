@@ -2,85 +2,30 @@
   "preFilter": {
     "uiData": {
       "mode": "\u0026\u0026",
-      "$latestOperator": "\u0026\u0026",
-      "$filterOptions": "rules",
       "conditions": [
         {
           "input": "statut",
           "col": "contrat_id",
           "string": "Refuse",
-          "$showList": false,
+          "num": 0.0,
           "items": [],
-          "operator": "!\u003d [string]"
+          "operator": "!\u003d [string]",
+          "num2": 0.0
         }
       ]
     },
-    "$status": {},
     "distinct": false,
     "enabled": true
   },
   "keys": [
     {
-      "last": false,
-      "max": false,
-      "column": "month",
-      "count": false,
-      "sum": false,
-      "concat": false,
-      "type": "bigint",
-      "mode": false,
-      "countDistinct": false,
-      "min": false,
-      "avg": false,
-      "median": false,
-      "stddev": false,
-      "first": false
+      "column": "month"
     },
     {
-      "last": false,
-      "max": false,
-      "firstLastNotNull": false,
-      "column": "branche",
-      "count": false,
-      "$idx": 11,
-      "sum": false,
-      "concat": false,
-      "type": "string",
-      "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
-      "min": false,
-      "countDistinct": false,
-      "avg": false,
-      "median": false,
-      "$selected": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
+      "column": "branche"
     },
     {
-      "last": false,
-      "max": false,
-      "firstLastNotNull": false,
-      "column": "year",
-      "count": false,
-      "$idx": 3,
-      "sum": false,
-      "concat": false,
-      "type": "bigint",
-      "mode": false,
-      "concatDistinct": false,
-      "sum2": false,
-      "min": false,
-      "countDistinct": false,
-      "avg": false,
-      "median": false,
-      "$selected": false,
-      "stddev": false,
-      "modeMultiple": false,
-      "modeIncludeNulls": false,
-      "first": false
+      "column": "year"
     }
   ],
   "values": [
@@ -90,7 +35,6 @@
       "firstLastNotNull": false,
       "column": "sinistre_id",
       "count": true,
-      "$idx": 0,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -101,7 +45,6 @@
       "countDistinct": false,
       "avg": false,
       "median": false,
-      "$selected": false,
       "stddev": false,
       "modeMultiple": false,
       "modeIncludeNulls": false,
@@ -113,7 +56,6 @@
       "firstLastNotNull": false,
       "column": "contrat_id",
       "count": false,
-      "$idx": 1,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -135,7 +77,6 @@
       "firstLastNotNull": false,
       "column": "date_survenance",
       "count": false,
-      "$idx": 2,
       "sum": false,
       "concat": false,
       "type": "dateonly",
@@ -157,7 +98,6 @@
       "firstLastNotNull": false,
       "column": "date_declaration",
       "count": false,
-      "$idx": 3,
       "sum": false,
       "concat": false,
       "type": "dateonly",
@@ -179,7 +119,6 @@
       "firstLastNotNull": false,
       "column": "type_sinistre",
       "count": false,
-      "$idx": 4,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -201,7 +140,6 @@
       "firstLastNotNull": false,
       "column": "montant",
       "count": false,
-      "$idx": 5,
       "sum": true,
       "concat": false,
       "type": "double",
@@ -212,7 +150,6 @@
       "countDistinct": false,
       "avg": true,
       "median": false,
-      "$selected": false,
       "stddev": false,
       "modeMultiple": false,
       "modeIncludeNulls": false,
@@ -224,7 +161,6 @@
       "firstLastNotNull": false,
       "column": "statut",
       "count": false,
-      "$idx": 6,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -246,7 +182,6 @@
       "firstLastNotNull": false,
       "column": "client_id",
       "count": false,
-      "$idx": 7,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -268,7 +203,6 @@
       "firstLastNotNull": false,
       "column": "produit_code",
       "count": false,
-      "$idx": 8,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -290,7 +224,6 @@
       "firstLastNotNull": false,
       "column": "pays",
       "count": false,
-      "$idx": 9,
       "sum": false,
       "concat": false,
       "type": "string",
@@ -355,41 +288,6 @@
   },
   "computedColumns": [],
   "postFilter": {
-    "$status": {
-      "schema": {
-        "columns": [
-          {
-            "name": "month",
-            "type": "bigint"
-          },
-          {
-            "name": "branche",
-            "type": "string"
-          },
-          {
-            "name": "year",
-            "type": "bigint"
-          },
-          {
-            "name": "sinistre_id_count",
-            "type": "bigint"
-          },
-          {
-            "name": "montant_avg",
-            "type": "double"
-          },
-          {
-            "name": "montant_sum",
-            "type": "double"
-          },
-          {
-            "name": "count",
-            "type": "bigint"
-          }
-        ],
-        "userModified": false
-      }
-    },
     "distinct": false,
     "enabled": false
   },

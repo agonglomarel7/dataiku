@@ -23,7 +23,7 @@
     "main": {
       "items": [
         {
-          "ref": "sinistres_enrichis_by_month_V2",
+          "ref": "sinistres_enrichis_by_month",
           "appendMode": false
         }
       ]
